@@ -1,0 +1,327 @@
+﻿1-
+
+
+  class jugadordefutbol
+    {
+       public string apellido;
+       public int numero;
+
+
+        
+       
+    }
+
+
+ static void Main(string[] args)
+        {
+
+
+            jugadordefutbol j1 = new jugadordefutbol();
+            
+
+
+            j1.apellido = "cuchitini";
+            j1.numero = 10;
+
+
+            Console.WriteLine(j1.apellido);
+            Console.WriteLine(j1.numero);
+
+
+            Console.ReadKey();
+        }
+
+
+
+
+2-
+
+
+    class jugadordefutbol
+    {
+        public string apellido;
+        public int numero;
+        public string nombre;
+        public string posicion;
+
+
+        
+       
+    }
+
+
+
+
+  jugadordefutbol j1 = new jugadordefutbol();
+            jugadordefutbol j2 = new jugadordefutbol();
+            jugadordefutbol j3 = new jugadordefutbol();
+            jugadordefutbol j4 = new jugadordefutbol();
+
+
+
+
+            j1.apellido = "cuchitini";
+            j1.numero = 10;
+            j1.nombre = "julio";
+            j1.posicion = "delantero";
+
+
+            j2.apellido = "cuchitini";
+            j2.numero = 9;
+            j2.nombre = "julio";
+            j2.posicion = "delantero";
+
+
+            j3.apellido = "paredes";
+            j3.numero = 14;
+            j3.nombre = "fernando";
+            j3.posicion = "medio campista";
+
+
+            j4.apellido = "alonzo";
+            j4.numero = 7;
+            j4.nombre = "hernesto";
+            j4.posicion = "defensa";
+
+
+
+
+
+
+            Console.WriteLine("datos de jugador 1");
+            Console.WriteLine(j1.apellido);
+            Console.WriteLine(j1.numero);
+            Console.WriteLine(j1.nombre);
+            Console.WriteLine(j1.posicion);
+            Console.WriteLine("----------------");
+            Console.WriteLine("datos de jugador 2");
+            Console.WriteLine(j2.apellido);
+            Console.WriteLine(j2.numero);
+            Console.WriteLine(j2.nombre);
+            Console.WriteLine(j2.posicion);
+            Console.WriteLine("----------------");
+            Console.WriteLine("datos de jugador 3");
+            Console.WriteLine(j3.apellido);
+            Console.WriteLine(j3.numero);
+            Console.WriteLine(j3.nombre);
+            Console.WriteLine(j3.posicion);
+
+
+            Console.WriteLine("----------------");
+
+
+            Console.WriteLine("datos de jugador 4");
+            Console.WriteLine(j4.apellido);
+            Console.WriteLine(j4.numero);
+            Console.WriteLine(j4.nombre);
+            Console.WriteLine(j4.posicion);
+
+
+            Console.ReadKey();
+3-
+
+
+  class Puerta
+    {
+   
+        public string abrir()
+        {
+            return "se abrio la puerta";
+        }
+        
+        public string cerrar()
+        {
+            return "se cerro la puerta";
+        }
+
+
+        public string MateoLaCierra()
+        {
+            return "la puerta esta mal cerrada";
+        }
+    }
+
+
+
+
+ static void Main(string[] args)
+        {
+
+
+            Puerta persona = new Puerta();
+
+
+            Console.WriteLine(persona.abrir());
+            Console.WriteLine(persona.cerrar());
+            Console.WriteLine(persona.MateoLaCierra());
+
+
+            Console.ReadKey();
+        }
+
+
+
+
+4-
+
+
+ class Puerta
+    {
+        public bool estadoLuz = false;
+        public void EncenderLuz()
+        {
+            estadoLuz = true;
+        }
+
+
+        public void ApagarLuz()
+        {
+            estadoLuz = false;
+        }
+    }
+
+
+  static void Main(string[] args)
+        {
+
+
+            Puerta persona = new Puerta();
+
+
+            persona.ApagarLuz();
+            persona.EncenderLuz();
+
+
+            if(persona.estadoLuz == true)
+            {
+                Console.WriteLine("la luz esta prendida");
+
+
+            }
+            else
+            {
+                Console.WriteLine("la luz esta apagada");
+            }
+
+
+            Console.ReadKey();
+        }
+    }
+}
+
+
+  static void Main(string[] args)
+        {
+
+
+            Puerta persona = new Puerta();
+
+
+            persona.ApagarLuz();
+            persona.EncenderLuz();
+
+
+            if(persona.estadoLuz == true)
+            {
+                Console.WriteLine("la luz esta prendida");
+
+
+            }
+            else
+            {
+                Console.WriteLine("la luz esta apagada");
+            }
+
+
+            Console.ReadKey();
+        }
+    }
+}
+5-
+
+
+ class Puerta
+    {
+        public bool estadoLuz = false;
+        public void EncenderLuz()
+        {
+            string luz;   
+            Console.WriteLine("¿queres prender o apagar la luz?");
+            luz = Console.ReadLine();
+
+
+            if (luz == "apagar")
+            {
+                estadoLuz = false;
+                Console.WriteLine("apagaste la luz");
+            }
+            else if (luz == "prender")
+            {
+                estadoLuz = true;
+                Console.WriteLine("prendiste la luz");
+            }
+        }
+
+
+    }
+
+
+
+
+ class Program
+    {
+        static void Main(string[] args)
+        {
+
+
+            Puerta persona = new Puerta();
+
+
+            persona.EncenderLuz();
+
+
+            Console.ReadKey();
+        }
+    }
+
+
+
+
+6-
+
+
+  class sueldo
+    {
+        public int sueldos;
+        public void CambiarSueldo(int nuevoSueldo)
+        {
+            sueldos = nuevoSueldo;
+        }
+
+
+    }
+}
+
+
+ static void Main(string[] args)
+        {
+
+
+            sueldo empleado = new sueldo();
+
+
+            empleado.sueldos = 3000;
+
+
+            Console.WriteLine("sueldo original " + empleado.sueldos);
+            Console.WriteLine("¿que nuevo sueldo tiene?");
+            int Nuevosueldo = int.Parse(Console.ReadLine());
+
+
+            empleado.CambiarSueldo(Nuevosueldo);
+            Console.WriteLine("ahora tiene " + empleado.sueldos);
+
+
+            Console.ReadKey();
+        }
+    }

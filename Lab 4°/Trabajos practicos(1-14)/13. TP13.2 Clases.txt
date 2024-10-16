@@ -1,0 +1,551 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class domicilio
+    {
+        public string calle;
+        public int numetro;
+        public int codigo_postal;
+
+
+        public domicilio(string calle, int numetro, int codigo_postal)
+        {
+            this.calle = calle;
+            this.numetro = numetro;
+            this.codigo_postal = codigo_postal;
+        public domicilio()
+        {
+        }
+
+
+        }
+    }
+}
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            domicilio casa1 = new domicilio("pedernera", 850, 3456);
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class notebook
+    {
+        public int precio;
+        public string marca;
+        public string modelo;
+        public string madeIn;
+
+
+        public notebook(int precio, string marca, string modelo, string madeIn)
+        {
+            this.precio = precio;
+            this.marca = marca;
+            this.modelo = modelo;
+            this.madeIn = madeIn;
+        }
+
+
+        public int SubirPrecio(int nuevoPrecio)
+        {
+            return precio + nuevoPrecio;
+        }
+    }
+}
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            notebook compu1 = new notebook(10000, "apple", "hf24", "china");
+            notebook compu2 = new notebook(50420, "lenovo", "eh37", "china");
+            notebook compu3 = new notebook(42316, "mac", "dr24", "china");
+
+
+            Console.WriteLine(compu1.precio);
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class NombreCompleto
+    {
+        string nombre;
+        string apellido;
+
+
+        public string Nombre
+        {
+            get
+            {
+                return nombre;
+            }
+
+
+            set
+            {
+                nombre = value;
+            }
+        }
+
+
+        public string Apellido
+        {
+            get
+            {
+                return apellido;
+            }
+
+
+            set
+            {
+                apellido = value;
+            }
+        }
+        
+
+
+        public NombreCompleto(string nombre, string apellido)
+        {
+            this.nombre = nombre;
+            this.apellido = apellido;
+        }
+    }
+}
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            NombreCompleto p1 = new NombreCompleto("Luca", "Castelli");
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Auto
+    {
+        string marca;
+        string modelo;
+        int km;
+        int precio;
+
+
+        public string Marca
+        {
+            get
+            {
+                return marca;
+            }
+
+
+            set
+            {
+                marca = value;
+            }
+        }
+
+
+        public string Modelo
+        {
+            get
+            {
+                return modelo;
+            }
+
+
+            set
+            {
+                modelo = value;
+            }
+        }
+
+
+        public int Km
+        {
+            get
+            {
+                return km;
+            }
+
+
+            set
+            {
+                km = value;
+            }
+        }
+
+
+        public int Precio
+        {
+            get
+            {
+                return precio;
+            }
+
+
+            set
+            {
+                precio = value;
+            }
+        }
+
+
+        public Auto(string marca, string modelo, int km, int precio)
+        {
+            this.marca = marca;
+            this.modelo = modelo;
+            this.km = km;
+            this.precio = precio;
+        }
+    }
+}
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Auto a1 = new Auto("Fiat", "suran cross", 10000, 10);
+
+
+            Console.WriteLine(a1.Marca);
+            Console.WriteLine(a1.Modelo);
+            Console.WriteLine(a1.Km);
+            Console.WriteLine(a1.Precio);
+
+
+            a1.Precio = 5;
+
+
+            Console.WriteLine(a1.Marca);
+            Console.WriteLine(a1.Modelo);
+            Console.WriteLine(a1.Km);
+            Console.WriteLine(a1.Precio);
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class ViajeEnColectivo
+    {
+        int lineaColectivo;
+        DateTime fecha;
+
+
+        public int LineaColectivo
+        {
+            get
+            {
+                return lineaColectivo;
+            }
+
+
+            set
+            {
+                lineaColectivo = value;
+            }
+        }
+
+
+        public DateTime Fecha
+        {
+            get
+            {
+                return fecha;
+            }
+
+
+            set
+            {
+                fecha = value;
+            }
+        }
+
+
+        public ViajeEnColectivo(int lineaColectivo, DateTime fecha)
+        {
+            this.lineaColectivo = lineaColectivo;
+            this.fecha = fecha;
+        }
+        public string ImprimirViaje(int lineaColectivo, DateTime fecha)
+        {
+            return "Viaje realizado el " + fecha.Day + " de " + fecha.Month + " de " + fecha.Year + ": Línea " + lineaColectivo;
+        }
+    }
+}
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            DateTime fecha1 = new DateTime(2023, 9, 14);
+            ViajeEnColectivo colectivo1 = new ViajeEnColectivo(19, fecha1);
+            Console.WriteLine(colectivo1.ImprimirViaje(colectivo1.LineaColectivo, colectivo1.Fecha));
+
+
+            DateTime fecha2 = new DateTime(2023, 8, 30);
+            ViajeEnColectivo colectivo2 = new ViajeEnColectivo(19, fecha1);
+            Console.WriteLine(colectivo2.ImprimirViaje(colectivo2.LineaColectivo, colectivo1.Fecha));
+
+
+            DateTime fecha3 = new DateTime(2023, 10, 25);
+            ViajeEnColectivo colectivo3 = new ViajeEnColectivo(19, fecha1);
+            Console.WriteLine(colectivo3.ImprimirViaje(colectivo3.LineaColectivo, colectivo1.Fecha));
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class perfil
+    {
+        string nombre;
+        double numeroDeCamiseta;
+        string posición;
+        DateTime fecha;
+        double altura;
+
+
+        public string Nombre
+        {
+            get
+            {
+                return nombre;
+            }
+
+
+            set
+            {
+                nombre = value;
+            }
+        }
+
+
+        public double NumeroDeCamiseta
+        {
+            get
+            {
+                return numeroDeCamiseta;
+            }
+
+
+            set
+            {
+                numeroDeCamiseta = value;
+            }
+        }
+
+
+        public string Posición
+        {
+            get
+            {
+                return posición;
+            }
+
+
+            set
+            {
+                posición = value;
+            }
+        }
+
+
+        public DateTime Fecha
+        {
+            get
+            {
+                return fecha;
+            }
+
+
+            set
+            {
+                fecha = value;
+            }
+        }
+
+
+        public double Altura
+        {
+            get
+            {
+                return altura;
+            }
+
+
+            set
+            {
+                altura = value;
+            }
+        }
+
+
+        public perfil(string nombre, double numeroDeCamiseta, string posición, DateTime fecha, double altura)
+        {
+            this.nombre = nombre;
+            this.numeroDeCamiseta = numeroDeCamiseta;
+            this.posición = posición;
+            this.fecha = fecha;
+            this.altura = altura;
+        }
+
+
+        public double CalcularNivelDeBelleza(double numeroDeCamiseta, double altura)
+        {
+            return numeroDeCamiseta * altura;
+        }
+        public bool PuedeAtajar(string posición)
+        {
+            return (posición == "arquero");
+        }
+    }
+}
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            DateTime nacimiento = new DateTime(2000, 9, 14);
+            perfil AgustínGiay = new perfil("AgustínGiay", 5, "arquero", nacimiento, 1.75);
+
+
+            Console.WriteLine(AgustínGiay.CalcularNivelDeBelleza(numeroDeCamiseta, altura));
+            Console.WriteLine(AgustínGiay.PuedeAtajar(posición));
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------

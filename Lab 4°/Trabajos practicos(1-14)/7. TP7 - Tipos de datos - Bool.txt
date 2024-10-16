@@ -1,0 +1,61 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese un valor ");
+            a = int.Parse(Console.ReadLine());
+
+            int b;
+            Console.WriteLine("ingrese un valor ");
+            b = int.Parse(Console.ReadLine());
+
+            bool resultado;
+            resultado = (a == b);
+
+            Console.WriteLine(resultado);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese un valor ");
+            a = int.Parse(Console.ReadLine());
+            bool distinto;
+            if (a != 0)
+            {
+                distinto = true;
+            }
+            else
+            {
+                distinto = false;
+            }
+
+            Console.WriteLine("¿es distinto a 0? ");
+            Console.WriteLine(distinto);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------

@@ -1,0 +1,642 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriz = new int[3, 3];
+            Console.WriteLine("tiene " + matriz.GetLength(0) + " filas , " + matriz.GetLength(1) + " columnas y " + matriz.Length + " valores ");
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriz = { { 1, 2, 3 }, { 4, 5, 6 } }; for (int i = 0; i < matriz.GetLength(0); i++){
+                for (int j = 0; j < matriz.GetLength(1); j++){
+                    Console.Write(matriz[i, j] + " ");
+                }
+                Console.WriteLine();
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriz = new int[3, 3];
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.WriteLine("ingrese un valor para la fila " + i + ", columna " + j);
+                    matriz[i, j] = int.Parse(Console.ReadLine());
+                }
+            }
+
+
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.Write(matriz[i, j] + " ");
+                }
+                Console.WriteLine();
+            }
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriz = new int[10, 10];
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    matriz[i, j] = (i + 1) * (j + 1);
+                }
+            }
+
+
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.Write(matriz[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriz = new int[5, 2];
+            Random r = new Random();
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    matriz[i, j] = r.Next(1, 51);
+                }
+            }
+
+
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.Write(matriz[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+
+
+            Console.WriteLine();
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                    Console.WriteLine(matriz[i, 0] + matriz[i, 1]);
+            }
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriz = new int[6, 6];
+            Random r = new Random();
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    matriz[i, j] = r.Next(1, 101);
+                }
+            }
+
+
+
+
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.Write(matriz[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+
+
+
+
+            Console.WriteLine();
+
+
+            int impar = 0;
+            int mayor = 0;
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    if (matriz[i, j] % 2 != 0)
+                    {
+                        impar++;
+                    }
+                    if (matriz[i, j] > 50)
+                    {
+                        mayor++;
+                    }
+                }
+            }
+            Console.WriteLine(impar);
+            Console.WriteLine(mayor);
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string[,] matriz = { { "56", "55", "54", "53", "52" }, { "Rauw Alejandro", "Peso Pluma", "Arcángel", "Shakira", "Quevedo" } };
+
+
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.Write(matriz[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+
+
+
+
+            Console.Write("Elige una sesion de Bizz: ");
+            string sesion = (Console.ReadLine());
+
+
+            for (int j = 0; j < matriz.GetLength(1); j++)
+            {
+                if (sesion == matriz[0, j])
+                {
+                        Console.WriteLine(matriz[1, j]);
+                }
+                else
+                {
+                    Console.WriteLine("ERROR");
+                }
+            }
+
+
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriz = new int[4, 4];
+            Random r = new Random();
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    matriz[i, j] = r.Next(1, 51);
+                }
+            }
+
+
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.Write(matriz[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+
+
+            Console.WriteLine();
+
+
+            int suma = 0;
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    if (i == j)
+                    {
+                        suma += matriz[i, j];
+                    }
+                    
+                }
+            }
+            Console.WriteLine(suma);
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriz = new int[2, 2];
+            Random r = new Random();
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    matriz[i, j] = r.Next(1, 11);
+                }
+            }
+
+
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.Write(matriz[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+
+
+            Console.WriteLine();
+
+
+            int multia = 1;
+            int multib = 1;
+            int resta = 0;
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    if (i == j)
+                    {
+                        multia *= matriz[i, j];
+                    }
+
+
+                }
+            }
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    if (i != j)
+                    {
+                        multib *= matriz[i, j];
+                    }
+
+
+                }
+            }
+            resta = multia - multib;
+
+
+            Console.WriteLine(resta);
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[,] matriza = new int[5, 2];
+            int[,] matrizb = new int[2, 4];
+            Random r = new Random();
+
+
+            for (int i = 0; i < matriza.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriza.GetLength(1); j++)
+                {
+                    matriza[i, j] = r.Next(1, 11);
+                }
+            }
+
+
+
+
+            for (int i = 0; i < matriza.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriza.GetLength(1); j++)
+                {
+                    Console.Write(matriza[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+
+
+
+
+            for (int i = 0; i < matriza.GetLength(0); i++)
+            {
+                for (int j = 0; j < matrizb.GetLength(1); j++)
+                {
+                    matrizb[i, j] = r.Next(1, 11);
+                }
+            }
+
+
+
+
+            for (int i = 0; i < matrizb.GetLength(0); i++)
+            {
+                for (int j = 0; j < matrizb.GetLength(1); j++)
+                {
+                    Console.Write(matrizb[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+            Console.WriteLine();
+
+
+            Funcion(matriza, matrizb);
+
+
+            Console.ReadKey();
+        }
+
+
+        static bool Funcion(int[,] matriza, int[,] matrizb)
+        {
+            return (matriza.GetLongLength(1) == matrizb.GetLongLength(0));
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+
+            char[,] matriz = new char[3, 3];
+            char aux;
+
+
+
+
+            while (MatrizIncompleta(matriz))
+            {
+                Console.WriteLine("ingrese una la fila: ");
+                int fila = int.Parse(Console.ReadLine());
+
+
+                Console.WriteLine("ingrese una la columna: ");
+                int columna = int.Parse(Console.ReadLine());
+
+
+                if (ExistePosicion(matriz, fila, columna))
+                {
+                    if (PosicionVacia(matriz, fila, columna))
+                    {
+
+
+                        Console.WriteLine("ingrese un valor para la fila " + fila + " y columna " + columna + ": ");
+                        aux = char.Parse(Console.ReadLine());
+                        matriz[fila, columna] = aux;
+                    }
+                }
+            }
+
+
+
+
+            Console.WriteLine();
+
+
+
+
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    Console.Write(matriz[i, j] + "\t");
+                }
+                Console.WriteLine();
+            }
+
+
+            Console.WriteLine();
+
+
+            Console.ReadKey();
+        }
+
+
+        static bool ExistePosicion(char[,] matriz, int fila, int columna)
+        {
+            return (matriz.GetLength(0) > fila && matriz.GetLength(1) > columna);
+        }
+        static bool PosicionVacia(char[,] matriz, int fila, int columna)
+        {
+            return (matriz[fila, columna] == '\0');
+        }
+        static bool MatrizIncompleta(char[,] matriz)
+        {
+            for (int i = 0; i < matriz.GetLength(0); i++)
+            {
+                for (int j = 0; j < matriz.GetLength(1); j++)
+                {
+                    if (matriz[i, j] == '\0')
+                    {
+                        return true;
+
+
+                    }
+                }
+            }
+            return false;
+
+
+        }
+    }
+}
+//-------------------------------------------------------------------------------------------------------------------------

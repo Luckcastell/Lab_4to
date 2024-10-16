@@ -1,0 +1,491 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 1;
+            while (a <= 10)
+            {
+                Console.WriteLine(a);
+                a++;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 1;
+            while (a <= 100)
+            {
+                Console.WriteLine(a);
+                a++;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 1;
+            while (a <= 100)
+            {
+                if(a % 5 == 0)
+                {
+                    Console.WriteLine(a);
+
+
+                }
+                a++;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 400;
+            while (a <= 500)
+            {
+                if(a % 5 == 0)
+                {
+                    Console.WriteLine(a);
+
+
+                }
+                a++;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 0;
+            do
+            {
+                Console.WriteLine("ingrese un numero");
+                a = int.Parse(Console.ReadLine());
+            } while (a != 0);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 0;
+            int b = 0;
+            do
+            {
+                Console.WriteLine("ingrese un numero");
+                a = int.Parse(Console.ReadLine());
+                b += a;
+            } while (a != 0);
+            Console.WriteLine("La suma de todos los numeros es: " + b);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+
+
+            Console.WriteLine("ingrese el tiempo en segundos");
+            a = int.Parse(Console.ReadLine());
+            while (a > 0)
+            {
+                Console.ReadKey();
+                Thread.Sleep(1000);
+                Console.Clear();
+                a--;
+                Console.WriteLine(a);
+            }
+            Console.WriteLine("RING RING");
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese un valor entre 1 y 10");
+            do
+            {
+                a = int.Parse(Console.ReadLine());
+                switch (a)
+                {
+                    case 1:
+                    case 2:
+                    case 3:
+                    case 5:
+                    case 7:
+                        Console.WriteLine("es primo");
+                        break;
+                    case 4:
+                    case 6:
+                    case 8:
+                    case 9:
+                    case 10:
+                        Console.WriteLine("no es primo");
+                        break;
+                    default:
+                        Console.WriteLine("ERROR");
+                        break;
+                }
+            } while (a < 1 || a > 10);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string a;
+            int b = 0;
+            Console.WriteLine("Tiene pelos por fuera...");
+            Console.WriteLine("Es humedo por dentro...");
+
+
+            do
+            {
+                a = Console.ReadLine();
+                if (a != "COCO")
+                {
+                    Console.WriteLine("Fallaste, Prueba uasando solo mayusculas");
+                    b++;
+                    if (b >= 2)
+                    {
+                        Console.WriteLine("Empieza por ¨C¨");
+                    }
+
+
+                    /*if (b >= 6)                              // B
+                    {                                          // B
+                        Console.WriteLine("Termina por ¨O¨");  // B
+                    }*/                                        // B
+                }
+
+
+            } while (a != "COCO");
+
+
+            Console.WriteLine("GANASTE");
+            /*Console.WriteLine("Tuviste " + b + "intentos");  // A*/
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string a;
+            int b = 0;
+            Console.WriteLine("Tiene pelos por fuera...");
+            Console.WriteLine("Es humedo por dentro...");
+
+
+            do
+            {
+                a = Console.ReadLine();
+                if (a != "COCO")
+                {
+                    Console.WriteLine("Fallaste, Prueba uasando solo mayusculas");
+                    b++;
+                    if (b >= 2)
+                    {
+                        Console.WriteLine("Empieza por ¨C¨");
+                    }
+
+
+                    /*if (b >= 6)                              // B
+                    {                                          // B
+                        Console.WriteLine("Termina por ¨O¨");  // B
+                    }*/                                        // B
+                }
+
+
+            } while (a != "COCO");
+
+
+            Console.WriteLine("GANASTE");
+            Console.WriteLine("Tuviste " + b + "intentos");  // A
+            Console.ReadKey();
+        }
+    }
+}
+//-------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string a;
+            int b = 0;
+            Console.WriteLine("Tiene pelos por fuera...");
+            Console.WriteLine("Es humedo por dentro...");
+
+
+            do
+            {
+                a = Console.ReadLine();
+                if (a != "COCO")
+                {
+                    Console.WriteLine("Fallaste, Prueba uasando solo mayusculas");
+                    b++;
+                    if (b >= 2)
+                    {
+                        Console.WriteLine("Empieza por ¨C¨");
+                    }
+
+
+                    if (b >= 6)                                // B
+                    {                                          // B
+                        Console.WriteLine("Termina por ¨O¨");  // B
+                    }                                          // B
+                }
+
+
+            } while (a != "COCO");
+
+
+            Console.WriteLine("GANASTE");
+            Console.WriteLine("Tuviste " + b + "intentos");  // A
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 51;
+            int b;
+            int c = 0;
+            do
+            {
+                Console.WriteLine("adivina un numero");
+                b = int.Parse(Console.ReadLine());
+                c++;
+                if (b < a)
+                {
+                    Console.WriteLine("MAL");
+                    Console.WriteLine(b + " es menor");
+                }
+                if (b > a)
+                {
+                    Console.WriteLine("MAL");
+                    Console.WriteLine(b + " es mayor");
+                }
+            
+            } while (a != b);
+
+            Console.WriteLine("Adivinaste");
+            Console.WriteLine("Tuviste " + c + "intentos");
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int b = 0;
+            do
+            {
+                string usuario = "leonard";
+                string contraseña = "1234";
+                string usuarion;
+                string contraseñan;
+                int a = 0;
+                do
+                {
+                    Console.WriteLine("ingrse usuario");
+                    usuarion = Console.ReadLine();
+                    Console.WriteLine("y contraseña");
+                    contraseñan = Console.ReadLine();
+                    a++;
+                    if (usuario != usuarion)
+                    {
+                        Console.WriteLine("usuario incorrecto");
+                    }
+                    if (contraseña != contraseñan)
+                    {
+                        Console.WriteLine("contraseña incorrecta");
+                    }
+
+                } while ((usuario != usuarion || contraseña != contraseñan) && a <= 4);
+
+                if (a == 5)
+                {
+                    int c = 10;
+                    do
+                    {
+                        Console.Clear();
+                        Console.WriteLine("lola fue bloqueado");
+                        Console.WriteLine("espere " + c + " segundos");
+                        Thread.Sleep(1000);
+                        c--;
+                    } while (c != 0);
+                    Console.Clear();
+                }
+                else if (a < 5)
+                {
+                    b++;
+                }
+            } while(b != 1);
+            Console.WriteLine("inicio de sesion correcto");
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------

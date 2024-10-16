@@ -1,0 +1,152 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string[] agencias = { "TresVagos", "Despegado.com", "TurizoCity" };
+            string[] destinos = { "Roma", "Lisboa", "Madrid", "Atenas" };
+            int[,] precios = { { 100, 105, 107 }, { 110, 102, 111, }, { 98, 98, 96, }, { 110, 101, 115, } };
+
+
+
+
+            int sp1 = 0;
+            while (sp1 == 0)
+            {
+                Console.WriteLine("Ingrese el destino al que desea ir");
+                string destino = Console.ReadLine();
+                for (int i = 0; i < destinos.Length; i++)
+                {
+                    if (destino == destinos[i])
+                    {
+                        sp1++;
+                    }
+                }
+            }
+            Console.WriteLine(EncontrarPrecioMásBarato(destinos, precios, destino));
+
+
+
+
+            Console.WriteLine("----------------");
+
+
+
+
+            int[] auxiliar1 = SumarPreciosPorAgencia(agencias, precios);
+
+
+            for (int i = 0; i < agencias.Length; i++)
+            {
+                Console.WriteLine(auxiliar1[i]);
+            }
+
+
+
+
+            Console.WriteLine("----------------");
+
+
+
+
+            string[] auxiliar2 = Mayúsculas(destinos);
+
+
+            for (int i = 0; i < destinos.Length; i++)
+            {
+                Console.WriteLine(auxiliar2[i]);
+            }
+
+
+
+
+            Console.WriteLine("----------------");
+
+
+
+
+
+
+            Console.WriteLine("Ingrese el presupuesto para su viaje");
+            int presupuesto = int.Parse(Console.ReadLine());
+
+
+            int auxiliar3 = BuscarPorPresupuesto(precios, presupuesto);
+
+
+            for (int i = 0; i < destinos.Length; i++)
+            {
+                Console.WriteLine(auxiliar3);
+            }
+
+
+
+
+            Console.ReadKey();
+        }
+        static int EncontrarPrecioMásBarato(string[] destinos, int[,] precios, string destino)
+        {
+            int preciomasbajo = 999;
+            for (int i = 0; i < destinos.Length; i++)
+            {
+                if (destino == destinos[i])
+                {
+                    for (int x = 0; x < precios.GetLength(1); x++)
+                    {
+                        if (precios[i, x] < preciomasbajo)
+                        {
+                            preciomasbajo = precios[i, x];
+                        }
+                    }
+                }
+            }
+            return preciomasbajo;
+        }
+        static int[] SumarPreciosPorAgencia(string[] agencias, int[,] precios)
+        {
+            int[] precioTotal = new int[4];
+            for (int i = 0; i < agencias.Length; i++)
+            {
+                for (int x = 0; x < precios.GetLength(0); x++)
+                {
+                    precioTotal[i] += precios[x, i];
+                }
+            }
+            return precioTotal;
+        }
+        static string[] Mayúsculas(string[] destinos)
+        {
+
+
+            for (int i = 0; i < destinos.Length; i++)
+            {
+                destinos[i] = destinos[i].ToUpper();
+            }
+            return destinos;
+        }
+        static int BuscarPorPresupuesto(int[,] precios, int presupuesto)
+        {
+            int cantidad = 0;
+            for (int i = 0; i < precios.GetLength(0); i++)
+            {
+                for (int j = 0; j < precios.GetLength(1); j++)
+                {
+                    if (precios[i, j] <= presupuesto)
+                    {
+                        cantidad++;
+                        presupuesto -= precios[i, j];
+                    }
+                }
+            }
+            return cantidad;
+        }
+    }
+}

@@ -1,0 +1,235 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+    {
+        Console.Write("Hola mundo");
+        Console.ReadKey();
+    }
+    }
+}
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Luca");
+            Console.WriteLine("Castelli");
+            Console.ReadKey();
+    }
+    }
+}
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int edad = 16;
+            Console.WriteLine("Tu edad es: "+ edad);
+            Console.ReadKey();
+    }
+    }
+}
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int valor1 = 11, valor2 = 22, valor3 = 33;
+            Console.WriteLine(valor1);
+            Console.WriteLine(valor2);
+            Console.WriteLine(valor3);
+            Console.ReadKey();
+    }
+    }
+}
+
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string nombre;
+            Console.WriteLine("¿Cómo te llamás ?");
+            nombre = Console.ReadLine();
+            Console.WriteLine("Buenas tardes " + nombre);
+            Console.ReadKey();
+    }
+    }
+}
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string nombre;
+            nombre = Console.ReadLine();
+            Console.WriteLine("Hola");
+            Console.WriteLine("Buenas tardes");
+            Console.WriteLine("Mi nombre es" + nombre);
+            Console.WriteLine("Saludos");
+            Console.ReadKey();
+    }
+    }
+}
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string nombre;
+            Console.WriteLine("Hola");
+            Console.Write("Buenas tardes");
+            Console.WriteLine("¿Cuál es tu nombre? ");
+            nombre = Console.ReadLine();
+            Console.WriteLine("Saludos, " + nombre + ". Hasta luego.");
+            Console.ReadKey();
+    }
+    }
+}
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string nombre, edad, curso;
+            Console.WriteLine("Hola, buen día");
+            Console.WriteLine("¿Cuál es tu nombre? ");
+            nombre = Console.ReadLine();
+            Console.WriteLine("¿Cuál es tu edad? ");
+            edad = Console.ReadLine();
+            Console.WriteLine("¿Cuál es tu curso? ");
+            curso = Console.ReadLine();
+            Console.WriteLine("Hola " + nombre + ", tu edad es " + edad + " y estás en " + curso);
+            Console.ReadKey();
+    }
+    }
+}
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int edad, edadNueva, edadAnterior;
+            Console.WriteLine("Hola, buen día");
+            Console.WriteLine("Ingrese la edad para saber cuántos años tendrá en una década ");
+            edad = int.Parse(Console.ReadLine());
+            edadNueva = edad + 10;
+            Console.WriteLine("Tendrá " + edadNueva + " en una década ");
+            edadAnterior = edad - 1;
+            Console.WriteLine("Hace un año tenía " + edadAnterior);
+            Console.ReadKey();
+    }
+    }
+}
+—------------------------------------------------------------------------------------------
+a) 23
+b) 23
+c) 3+4*5
+d) 35
+e) 17
+f) -23
+g) 3+4*5
+—------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 0, b = 1, c = 10, d = 100;
+            Console.WriteLine(a + c + d * b);
+            Console.WriteLine((a * b) + c + "" + d);
+            Console.WriteLine((b * c) + "" + d + a);
+            Console.WriteLine((d * a) + c - b);
+            Console.WriteLine(a + (b * c * d));
+            Console.WriteLine((d * a) - c - b) ;
+            Console.WriteLine((c * a) - b - d);
+            Console.WriteLine(a + d - b - c);
+            Console.WriteLine(a * b * c * d);
+            Console.WriteLine(a * c * d + b);
+            Console.WriteLine(a + d + b - c);
+            Console.WriteLine(a - (d * c) + b);
+            Console.WriteLine(a - d + c + b);
+            Console.WriteLine(a - d - b + c);
+            Console.ReadKey();
+    }
+    }
+}

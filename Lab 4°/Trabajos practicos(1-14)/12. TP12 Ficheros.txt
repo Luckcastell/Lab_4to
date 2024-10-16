@@ -1,0 +1,46 @@
+﻿using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            
+            Console.WriteLine("escribir el nombre del archivo: ");
+            string nombre = Console.ReadLine();
+
+
+            StreamWriter escritura = new StreamWriter(nombre + ".txt", true);
+            escritura.Close();
+
+
+
+
+            Console.WriteLine("el nombre tiene " + ContarCaracteres(nombre) + " letras");
+
+
+            Console.ReadKey();
+        }
+        static int ContarCaracteres(string nombre)
+        {
+            int letras = 0;
+
+
+            for( int i = 0; i < nombre.Length; i++)
+            {
+                letras++;
+            }
+
+
+            return letras;
+        }
+    }
+}
+//----------------------------------------------------------------------------------------

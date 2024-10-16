@@ -1,0 +1,643 @@
+﻿//---------------------------------------------------------------------------------------------
+//PARTE 1
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+        
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+                if (a > 20)
+            {
+                Console.WriteLine("a es mayor que 20");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+           
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+                if (a < 75)
+            {
+                Console.WriteLine("a es menor que 75");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+                if (a != 0)
+            {
+                Console.WriteLine("a no es 0");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+                if (a % 2 == 0)
+            {
+                Console.WriteLine("a es par");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            if (a % 2 == 0)
+            {
+                Console.WriteLine("a es par");
+            }
+            else
+            {
+                Console.WriteLine("a es impar");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b");
+            b = int.Parse(Console.ReadLine());
+
+
+            if (a > b)
+            {
+                Console.WriteLine("a es mayor que b");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b");
+            b = int.Parse(Console.ReadLine());
+
+
+            if (a > b)
+            {
+                Console.WriteLine("a es mayor que b");
+            }
+            else if (a < b)
+            {
+                Console.WriteLine("b es mayor que a");
+            }
+            else
+            {
+                Console.WriteLine("a es igual que b");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b");
+            b = int.Parse(Console.ReadLine());
+
+
+            if (b != 0)
+            {
+                Console.WriteLine(a / b);
+            }
+            else
+            {
+                Console.WriteLine("no se puede dividir");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese su edad");
+            a = int.Parse(Console.ReadLine());
+
+
+            if (a < 18)
+            {
+                Console.WriteLine("no podes pasar");
+            }
+            else
+            {
+                Console.WriteLine("podes pasar");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string a;
+            Console.WriteLine("¿esta lloviendo?(si/no)");
+            a = Console.ReadLine();
+
+
+            if (a == "si")
+            {
+                Console.WriteLine("tenes que asistir a ed. fisica");
+            }
+            else if (a == "no")
+            {
+                Console.WriteLine("no tenes que asistir a ed. fisica");
+            }
+            else
+            {
+                Console.WriteLine("ERROR ERROR");
+                Console.WriteLine("contesta con si/no");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese la nota");
+            a = int.Parse(Console.ReadLine());
+
+
+            if (a >= 1 && a <= 10)
+            {
+                Console.WriteLine("nota valida");
+            }
+            else
+            {
+                Console.WriteLine("nota invalida");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//--------------------------------------------------------------------------------------------------------------------------
+//PARTE 2
+//--------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b");
+            b = int.Parse(Console.ReadLine());
+            int c;
+            Console.WriteLine("ingrese valor c");
+            c = int.Parse(Console.ReadLine());
+
+
+            if (a >= b && a >= c)
+            {
+                Console.WriteLine(a + " es el mayor");
+            }
+            else if (b >= a && b >= c)
+            {
+                Console.WriteLine(b + " es el mayor");
+            }
+            else if (c >= a && c >= b)
+            {
+                Console.WriteLine(c + " es el mayor");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b");
+            b = int.Parse(Console.ReadLine());
+            int c;
+            Console.WriteLine("ingrese valor c");
+            c = int.Parse(Console.ReadLine());
+
+
+            if (a >= b && a >= c)
+            {
+                Console.WriteLine(a + " es el mayor");
+            }
+            else if (b >= a && b >= c)
+            {
+                Console.WriteLine(b + " es el mayor");
+            }
+            else if (c >= a && c >= b)
+            {
+                Console.WriteLine(c + " es el mayor");
+            }
+
+
+
+
+            if (a <= b && a <= c)
+            {
+                Console.WriteLine(a + " es el menor");
+            }
+            else if (b <= a && b <= c)
+            {
+                Console.WriteLine(b + " es el menor");
+            }
+            else if (c <= a && c <= b)
+            {
+                Console.WriteLine(c + " es el menor");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int saldo = 10000;
+            int precio;
+            Console.WriteLine("ingrese precio");
+            precio = int.Parse(Console.ReadLine());
+
+
+            if (saldo >= precio)
+            {
+                Console.WriteLine("compra exitosa");
+                saldo -= precio;
+                Console.WriteLine("saldo actual: " + saldo);
+            }
+            else
+            {
+                Console.WriteLine("compra cancelada");
+            }
+            
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int nota;
+            Console.WriteLine("ingrese calificacioi}n");
+            nota = int.Parse(Console.ReadLine());
+
+
+            if (nota >= 0 && nota < 3)
+            {
+                Console.WriteLine("Bajo desempeño");
+            }
+            else if (nota >= 3 && nota < 6)
+            {
+                Console.WriteLine("Regular");
+            }
+            else if (nota >= 6 && nota < 8)
+            {
+                Console.WriteLine("Buen trabajo");
+            }
+            else if (nota >= 8 && nota <= 10)
+            {
+                Console.WriteLine("Excelente");
+            }
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int combo = 0;
+            string hamburguesa;
+            Console.WriteLine("¿de que tamaño quiere su hamburguesa?(S/M/L)");
+            hamburguesa = Console.ReadLine();
+
+
+            if (hamburguesa == "S")
+            {
+                combo += 500;
+            }
+            else if (hamburguesa == "M")
+            {
+                combo += 650;
+            }
+            else if (hamburguesa == "L")
+            {
+                combo += 750;
+            }
+
+
+            string bebida;
+            Console.WriteLine("¿quiere una bebida?(SI/NO)");
+            bebida = Console.ReadLine();
+
+
+            if (bebida == "SI")
+            {
+                combo += 150;
+            }
+
+
+            string postre;
+            Console.WriteLine("¿quiere un postre?(SI/NO)");
+            postre = Console.ReadLine();
+
+
+            if (postre == "SI")
+            {
+                combo += 100;
+            }
+
+
+            Console.WriteLine("su combo sale: $" + combo);
+            Console.ReadKey();
+        }
+    }
+}
+
+//--------------------------------------------------------------------------------------------------------------------------
+//PARTE 3
+//--------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string usuario = "jose_leonard", usuarioR;
+            string contraseña = "0.321456987", contraseñaR;
+            Console.WriteLine("ingrese usuario");
+            usuarioR = Console.ReadLine(); 
+            Console.WriteLine("ingrese contraseña");
+            contraseñaR = Console.ReadLine();
+
+            if (usuarioR == usuario && contraseñaR == contraseña)
+            {
+                Console.WriteLine("Secion iniciada");
+            }
+            else
+            {
+
+                Console.WriteLine("Usuario y/o contraseña incorecto/s");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string usuarioU = "jose_leonard", usuarioR;
+            string contraseñaU = "0.321456987", contraseñaR;
+            Console.WriteLine("ingrese usuario");
+            usuarioR = Console.ReadLine(); 
+            Console.WriteLine("ingrese contraseña");
+            contraseñaR = Console.ReadLine();
+
+            if (usuarioR == usuarioU)
+            {
+                Console.WriteLine("“" + usuarioR + "” ya esta en uso");
+            }
+            else
+            {
+                Console.WriteLine("cuenta crada");
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//---------------------------------------------------------------------------------------------

@@ -1,0 +1,403 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            List<string> temasVistos = new List<string>() { "clases", "variables", "fichero", "objetos" };
+
+
+            foreach (string tema in temasVistos)
+            {
+                Console.WriteLine(tema);
+            }
+
+
+            temasVistos.Add("if");
+            temasVistos.Add("for");
+            temasVistos.Add("foreach");
+            temasVistos.Add("switch");
+
+
+            Console.WriteLine(temasVistos.Count());
+
+
+            temasVistos.Insert(0, "contador");
+
+
+            temasVistos.Remove("contador");
+
+
+            temasVistos.Sort();
+
+
+            foreach (string tema in temasVistos)
+            {
+                Console.WriteLine(tema);
+            }
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//————————————————————————————————————————-
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Companiero companiero1 = new Companiero("nicolas", "delfino", "nico");
+            Companiero companiero2 = new Companiero("sofia", "herkovits", "sofi");
+            Companiero companiero3 = new Companiero("carola", "sabatino", "caro");
+
+
+            List <Companiero> misCompasFavoritos = new List<Companiero>() {};
+            
+            misCompasFavoritos.Add(companiero1);
+            misCompasFavoritos.Add(companiero2);
+            misCompasFavoritos.Add(companiero3);
+
+
+
+
+            foreach (Companiero companieroFav in misCompasFavoritos)
+            {
+                Console.WriteLine(companieroFav.Nombre);
+                Console.WriteLine(companieroFav.Apellido);
+                Console.WriteLine(companieroFav.Apodo);
+            }
+
+
+            misCompasFavoritos.Remove(companiero1);
+
+
+            foreach (Companiero companieroFav in misCompasFavoritos)
+            {
+                Console.WriteLine(companieroFav.Nombre);
+                Console.WriteLine(companieroFav.Apellido);
+                Console.WriteLine(companieroFav.Apodo);
+            }
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//————————————————————————————————————————-
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Procesador
+    {
+        string marca;
+        string modelo;
+
+
+        public Procesador(string marca, string modelo)
+        {
+            this.marca = marca;
+            this.modelo = modelo;
+        }
+
+
+        public string Marca
+        {
+            get
+            {
+                return marca;
+            }
+
+
+            set
+            {
+                marca = value;
+            }
+        }
+
+
+        public string Modelo
+        {
+            get
+            {
+                return modelo;
+            }
+
+
+            set
+            {
+                modelo = value;
+            }
+        }
+    }
+}
+//——————————————————————
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Computadora
+    {
+        Procesador procesador = new Procesador("intel", "a17");
+
+
+        public Computadora(Procesador procesador)
+        {
+            this.procesador = procesador;
+        }
+    }
+}
+//——————————————————————
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            List<Procesador> procesador = new List<Procesador>() { };
+            List<Computadora> computadora = new List<Computadora>() { };
+            
+            Console.ReadKey();
+        }
+    }
+}
+//————————————————————————————————————————-
+//5
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Alumno
+    {
+        string apellido;
+        string nombre;
+        int dni;
+
+
+        public string Apellido
+        {
+            get
+            {
+                return apellido;
+            }
+
+
+            set
+            {
+                apellido = value;
+            }
+        }
+
+
+        public string Nombre
+        {
+            get
+            {
+                return nombre;
+            }
+
+
+            set
+            {
+                nombre = value;
+            }
+        }
+
+
+        public int Dni
+        {
+            get
+            {
+                return dni;
+            }
+
+
+            set
+            {
+                dni = value;
+            }
+        }
+
+
+        public Alumno(string apellido, string nombre, int dni)
+        {
+            this.apellido = apellido;
+            this.nombre = nombre;
+            this.dni = dni;
+        }
+    }
+}
+//——————————————————————
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Curso
+    {
+        int año;
+        int division;
+        string turno;
+        List<Alumno> alumnos;
+
+
+        public int Año
+        {
+            get
+            {
+                return año;
+            }
+
+
+            set
+            {
+                año = value;
+            }
+        }
+
+
+        public int Division
+        {
+            get
+            {
+                return division;
+            }
+
+
+            set
+            {
+                division = value;
+            }
+        }
+
+
+        public string Turno
+        {
+            get
+            {
+                return turno;
+            }
+
+
+            set
+            {
+                turno = value;
+            }
+        }
+
+
+        internal List<Alumno> Alumnos
+        {
+            get
+            {
+                return alumnos;
+            }
+
+
+            set
+            {
+                alumnos = value;
+            }
+        }
+
+
+        public Curso(int año, int divicion, string turno)
+        {
+            this.año = año;
+            this.division = divicion;
+            this.turno = turno;
+        }
+
+
+        public void ExpulsarAlumno(int lugar)
+        {
+            alumnos.Remove(alumnos[lugar]);
+        }
+        public string VerAlumno(int lugar)
+        {
+            return "nombre: " + alumnos[lugar].Nombre + "\n" + "apellido: " + alumnos[lugar].Apellido + "\n" + "dni: " + alumnos[lugar].Dni;
+        }
+    }
+}
+//——————————————————————
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Curso curso = new Curso(4, 2, "mañana");
+            Alumno alumno1 = new Alumno("Delfino", "Nicola", 12345678);
+            Alumno alumno2 = new Alumno("Sabatini", "Carola", 87654321);
+
+
+            List<Alumno> alumnos = new List<Alumno>();
+            alumnos.Add(alumno1);
+            alumnos.Add(alumno2);
+
+
+            curso.Alumnos = alumnos;
+
+
+            Console.WriteLine("inserte el lugar, en la lista, del alumno a ver");
+            curso.VerAlumno(int.Parse(Console.ReadLine()));
+            Console.WriteLine("inserte el lugar, en la lista, del alumno a expulsar");
+            curso.ExpulsarAlumno(int.Parse(Console.ReadLine()));
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//————————————————————————————————————————-

@@ -1,0 +1,346 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b ");
+            b = int.Parse(Console.ReadLine());
+            Console.WriteLine(a + b);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b ");
+            b = int.Parse(Console.ReadLine());
+            int c;
+            Console.WriteLine("ingrese valor c ");
+            c = int.Parse(Console.ReadLine());
+            Console.WriteLine(a + b + c);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b ");
+            b = int.Parse(Console.ReadLine());
+            Console.WriteLine(a - b);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b ");
+            b = int.Parse(Console.ReadLine());
+            int c;
+            Console.WriteLine("ingrese valor c ");
+            c = int.Parse(Console.ReadLine());
+            Console.WriteLine(a * b * c);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese valor b ");
+            b = int.Parse(Console.ReadLine());
+            int c;
+            Console.WriteLine("ingrese valor c ");
+            c = int.Parse(Console.ReadLine());
+            Console.WriteLine((a + b + c) / 3);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            Console.WriteLine(a / 2);
+            Console.WriteLine(a / 4);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            Console.WriteLine(a % 7);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese lado a ");
+            a = int.Parse(Console.ReadLine());
+            int b;
+            Console.WriteLine("ingrese lado b ");
+            b = int.Parse(Console.ReadLine());
+            Console.WriteLine("area = " + (a * b));
+            Console.WriteLine("perimetro = " + (a + b + a + b));
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            a = 1000;
+            Console.WriteLine("el %10 de 1000 es: " + ((a / 100) * 10 ));
+            Console.WriteLine("el %23 de 1000 es: " + ((a / 100) * 23));
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            Console.WriteLine(a += 100);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            a -= 30;
+            int b;
+            Console.WriteLine("ingrese valor b ");
+            b = int.Parse(Console.ReadLine());
+            b -= 30;
+            Console.WriteLine("a = " + a);
+            Console.WriteLine("b = " + b);
+            Console.ReadKey();
+        }
+    }
+}
+------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            a /= 2;
+            int b;
+            Console.WriteLine("ingrese valor b ");
+            b = int.Parse(Console.ReadLine());
+            b /= 2;
+            Console.WriteLine("a = " + a);
+            Console.WriteLine("b = " + b);
+            Console.ReadKey();
+        }
+    }
+}
+-------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a ");
+            a = int.Parse(Console.ReadLine());
+            a *= a;
+            Console.WriteLine(a);
+            Console.ReadKey();
+        }
+    }
+}
+------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int cantidad = 0;
+            int valor = 0;
+            Console.WriteLine("ingrese el primer valor ");
+            valor = int.Parse(Console.ReadLine());
+            cantidad += valor;
+            Console.WriteLine("ingrese el segundo valor ");
+            valor = int.Parse(Console.ReadLine());
+            cantidad += valor;
+            Console.WriteLine("ingrese el tercer valor ");
+            valor = int.Parse(Console.ReadLine());
+            cantidad += valor;
+            Console.WriteLine("ingrese el ultimo valor ");
+            valor = int.Parse(Console.ReadLine());
+            cantidad += valor;
+            Console.WriteLine("cantidad  es: " + cantidad);
+            Console.ReadKey();
+        }
+    }
+}

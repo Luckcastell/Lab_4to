@@ -1,0 +1,113 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            byte a;
+
+            Console.WriteLine("ingrese su edad ");
+            a = Byte.Parse(Console.ReadLine());
+
+            Console.WriteLine("no pareces de " + a + ", pareces mas viejo");
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            byte a;
+            do
+            {
+                Console.WriteLine("ingrese un valor de dos cifras ");
+                a = Byte.Parse(Console.ReadLine());
+            } while (a < 9 || a > 100);
+            byte b;
+            do
+            {
+                Console.WriteLine("ingrese un valor de dos cifras ");
+                b = Byte.Parse(Console.ReadLine());
+            } while (b < 9 || b > 100);
+
+            short resultado;
+
+            resultado = (short)(a * b);
+
+            Console.WriteLine(resultado);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            Console.WriteLine("245 a binario: " + Convert.ToString(245, 2));
+            Console.WriteLine("245 a hexadecimal: " + Convert.ToString(245, 16));
+            Console.WriteLine("15 a binario: " + Convert.ToString(15, 2));
+            Console.WriteLine("15 a hexadecimal: " + Convert.ToString(15, 16));
+            Console.WriteLine("24 a binario: " + Convert.ToString(24, 2));
+            Console.WriteLine("24 a hexadecimal: " + Convert.ToString(24, 16));
+            Console.WriteLine("777 a binario: " + Convert.ToString(777, 2));
+            Console.WriteLine("777 a hexadecimal: " + Convert.ToString(777, 16));
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            String n1 = "0"; 
+            String n2 = "0"; 
+            String n3 = "013"; 
+            String n4 = "1011110"; 
+            String n5 = "110"; 
+                
+            Console.WriteLine(n1 + " a binario: " + Convert.ToInt32(n1, 16));
+            Console.WriteLine(n2 + " a binario: " + Convert.ToInt32(n2, 16));
+            Console.WriteLine(n3 + " a binario: " + Convert.ToInt32(n3, 8));
+            Console.WriteLine(n4 + " a binario: " + Convert.ToInt32(n4, 2));
+            Console.WriteLine(n5 + " a binario: " + Convert.ToInt32(n5, 2));
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------

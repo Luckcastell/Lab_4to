@@ -1,0 +1,361 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] numeros = new int[3];
+/*a*/       for (int i = 0; i < 3; i++)
+            {
+                Console.WriteLine("ingrese un valor");
+                numeros[i] = int.Parse(Console.ReadLine());
+            }
+/*b*/       for (int i = 0; i < 3; i++)
+            {
+                Console.WriteLine("valor " + (i + 1) + ": " + numeros[i]);
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            float[] numeros = { 1, 2, 3, 4, 5};
+
+            Console.WriteLine(numeros[3]);
+            Console.WriteLine(numeros[1]);
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string[] nombres = new string[4];
+/*a*/       for (int i = 0; i < 4; i++)
+            {
+                Console.WriteLine("ingrese un valor");
+                nombres[i] = Console.ReadLine();
+            }
+            Console.WriteLine("---------------------");
+/*b*/       foreach (string nombre in nombres)
+            {
+                Console.WriteLine(nombre);
+            }
+            Console.WriteLine("---------------------");
+/*c*/       for (int i = 3; i >= 0; i--)
+            {
+                Console.WriteLine(nombres[i]);
+            }
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string[] meses = { "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre" };
+            Console.WriteLine("ingrese un numero de mes: ");
+            int mes = int.Parse(Console.ReadLine());
+            Console.WriteLine(meses[mes-1]);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("ingrese la cantidad de numeros de su vector");
+            int numeros = int.Parse(Console.ReadLine());
+            int suma = 0;
+            int[] vector = new int[numeros];
+            for (int i = 0; i < numeros; i++)
+            {
+                Console.WriteLine("ingrese un valor");
+                vector[i] = int.Parse(Console.ReadLine());
+                suma += vector[i];
+            }
+            int promedio = suma / numeros;
+            Console.WriteLine("la suma es: " + suma);
+            Console.WriteLine("el promedio es: " + promedio);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string[] dias = { "02", "11", "23", "15" };
+
+            string[] meses = { "02", "02", "10", "01" };
+
+            string[] años = { "07", "06", "07", "05" };
+
+            Console.WriteLine("primera fecha:");
+            foreach (string dia in dias)
+            {
+                Console.Write(dia);
+                Console.Write(" / ");
+            }
+
+            Console.WriteLine("");
+
+            Console.WriteLine("segunda fecha:");
+            foreach (string mes in meses)
+            {
+                Console.Write(mes);
+                Console.Write(" / ");
+            }
+
+            Console.WriteLine("");
+
+            Console.WriteLine("tercera fecha:");
+            foreach (string año in años)
+            {
+                Console.Write(año);
+                Console.Write(" / ");
+            }
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] numeros = new int[10];
+
+            Random r = new Random();
+
+            int mg = -1;
+            int mc = 11;
+
+            for (int i = 0; i < 10; i++)
+            {
+                numeros[i] = r.Next(10);
+                Console.WriteLine(numeros[i]);
+
+                if (numeros[i] >= mg)
+                {
+                    mg = numeros[i];
+                }
+                if (numeros[i] <= mc)
+                {
+                    mc = numeros[i];
+                }
+            }
+
+            Console.WriteLine("el mas grande es: " + mg);
+            Console.WriteLine("el mas chico es: " + mc);
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] numeros = new int[10];
+
+            Random r = new Random();
+
+            int pares = 0;
+            int posicion;
+
+            for (int i = 0; i < 10; i++)
+            {
+                numeros[i] = r.Next(10);
+                Console.WriteLine(numeros[i]);
+
+                if (numeros[i] % 2 == 0)
+                {
+                    pares++ ;
+                }
+            }
+            Console.WriteLine("ingrese el numero a buscar: ");
+            int num = int.Parse(Console.ReadLine());
+            for (int i = 0; i < 10; i++)
+            { 
+                if (numeros[i] == num)
+                {
+                    posicion = i;
+                    Console.WriteLine("el " + num + " se encuentra en la posicion " + posicion);
+                }
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            double[] Vector1 = { -03, 05, 4.2 };
+            double[] Vector2 = { 7.5, -02, 2.8 };
+            double[] suma = { Vector1[0] + Vector2[0], Vector1[1] + Vector2[1], Vector1[2] + Vector2[2] };
+
+            Console.WriteLine("Vector1:" + "\t" + Vector1[0] + "\t" + Vector1[1] + "\t" + Vector1[2]);
+            Console.WriteLine("Vector2:" + "\t" + Vector2[0] + "\t" + Vector2[1] + "\t" + Vector2[2]);
+            Console.WriteLine("Suma:   " + "\t" + suma[0] + "\t" + suma[1] + "\t" + suma[2]);
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] vector = { 50, 26, 7, 9, 15, 27 };
+            Ordenar(vector);
+            MostrarArray(vector);
+
+            Console.WriteLine("---");
+            int[] numeros = { 3, 2, 1 };
+            Ordenar(numeros);
+            MostrarArray(numeros);
+
+            Console.WriteLine("---");
+            int[] multiplos = { -5, 5, -10, 25, 15, 35, -15, 20 };
+            Ordenar(multiplos);
+            MostrarArray(multiplos);
+
+            Console.WriteLine("---");
+            int[] numerosParaLaQuiniela = { 48, 45, 14, 71, 11, 77, 44, 65, 47, 23 };
+            Ordenar(numerosParaLaQuiniela);
+            MostrarArray(numerosParaLaQuiniela);
+
+            Console.WriteLine("---");
+            int[] notasDeDaniel = { 10, 10, 9, 9, 8, 8, 7, 10, 10 };
+            Ordenar(notasDeDaniel);
+            MostrarArray(notasDeDaniel);
+
+            Console.ReadKey();
+
+        }
+
+        static void MostrarArray(int[] vector)
+        {
+            for (int i = 0; i < vector.Length; i++)
+            {
+                Console.WriteLine(vector[i]);
+            }
+
+        }
+
+        static int[] Ordenar(int[] vector)
+        {
+            for (int i = 0; i < vector.Length; i++)
+            {
+                for (int j = i + 1; j < vector.Length; j++)
+                {
+                    if (vector[i] > vector[j])
+                    {
+                        int aux = vector[i];
+                        vector[i] = vector[j];
+                        vector[j] = aux;
+                    }
+                }
+            }
+            return vector;
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------

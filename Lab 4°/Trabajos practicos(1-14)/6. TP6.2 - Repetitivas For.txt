@@ -1,0 +1,529 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            for (int i = 0; i <= 10; i++)
+            {
+                Console.WriteLine(i);
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            for (int i = 0; i <= 50; i++)
+            {
+                Console.WriteLine(i);
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            for (int i = 50; i <= 0; i--)
+            {
+                Console.WriteLine(i);
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            for (int i = 50; i <= 120; i++)
+            {
+                if (i % 5== 0)
+                {
+                    Console.WriteLine(i);
+                }
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+
+
+            Console.WriteLine("ingrese un valor ");
+            a = int.Parse(Console.ReadLine());
+
+
+            for (int i = 0; i <= 10; i++)
+            {
+                Console.WriteLine(a + " X " + i + " = " + i*a);
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+
+
+            Console.WriteLine("ingrese un valor mayor a 1");
+            a = int.Parse(Console.ReadLine());
+
+
+            for (int i = 0; i <= a; i++)
+            {
+                Console.WriteLine(i);
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+
+
+            Console.WriteLine("ingrese un valor mayor a 1");
+            a = int.Parse(Console.ReadLine());
+
+
+            for (int i = 1; i <= a; i++)
+            {
+                if (i % 4 == 0)
+                {
+                    Console.WriteLine(i);
+                }
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese un valor");
+            a = int.Parse(Console.ReadLine());
+
+            int b;
+            Console.WriteLine("ingrese otro valor");
+            b = int.Parse(Console.ReadLine());
+
+            if (a < b)
+            {
+                for (int i = a; i <= b; i++)
+                {
+                    Console.WriteLine(i);
+                }
+            }
+            if (a > b)
+            {
+                for (int i = b; i <= a; i++)
+                {
+                    Console.WriteLine(i);
+                }
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+
+------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a, total = 0;
+            for(int i = 0; i < 10; i++)
+            {
+                Console.WriteLine("ingrese un valor ");
+                a = int.Parse(Console.ReadLine());
+                total += a;
+            }
+            Console.WriteLine("la suma de los diez numeros es: " + total);
+            Console.ReadKey();
+        }
+    }
+}//a
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a, total = 0, prome, i;
+            for(i = 0; i < 10; i++)
+            {
+                Console.WriteLine("ingrese un valor ");
+                a = int.Parse(Console.ReadLine());
+                total += a;
+            }
+            Console.WriteLine("la suma de los diez numeros es: " + total);
+            prome = total / i;
+            Console.WriteLine("el promedio de los diez numeros es: " + prome);
+            Console.ReadKey();
+        }
+    }
+}//b
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a, mayor = 0, menor = 0, i;
+            for(i = 0; i < 5; i++)
+            {
+                Console.WriteLine("ingrese un valor ");
+                a = int.Parse(Console.ReadLine());
+                if (i == 0)
+                {
+                    menor = a;
+                    mayor = a;
+                }
+                if (a < menor)
+                {
+                    menor = a;
+                }
+                if (a > mayor)
+                {
+                    mayor = a;
+                }
+            }
+            Console.WriteLine("el mayor valor es: " + mayor);
+            Console.WriteLine("el menor valor es: " + menor);
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int n, facto = 1;
+
+
+
+
+            Console.WriteLine("ingrese un valor ");
+            n = int.Parse(Console.ReadLine());
+
+
+
+
+            for(int i = 1; i <= n; i++)
+            {
+                facto *= i;
+            }
+
+
+
+
+            Console.WriteLine("su factorial es: " + facto);
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int bas, exp, poten = 1;
+
+
+
+
+            Console.WriteLine("ingrese la base de la potencia");
+            bas = int.Parse(Console.ReadLine());
+            Console.WriteLine("ingrese el exponente de la potencia ");
+            exp = int.Parse(Console.ReadLine());
+
+
+
+
+            poten = bas;
+
+
+
+
+            if (exp > 0)
+            {
+                for (int i = 1; i < exp; i++)
+                {
+                    poten *= bas;
+                }
+                Console.WriteLine("su potencia es: " + poten);
+            } 
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int num;
+
+
+
+
+            Console.WriteLine("ingrese un valor");
+            num = int.Parse(Console.ReadLine());
+
+
+
+
+            Console.WriteLine("es divisible por: ");
+            for (int i = num; i > 0; i--)
+            {
+                if (num % i == 0 )
+                {
+                    Console.WriteLine(i);
+                }
+            }
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string jugador;
+            int edad;
+
+
+
+
+            for (int i = 1; i <= 5;)
+            {
+                Console.WriteLine("ingrese el nombre y apellido del jugador");
+                jugador = Console.ReadLine();
+                Console.WriteLine("ingrese su edad");
+                edad = int.Parse(Console.ReadLine());
+
+
+
+
+                if (edad < 14 || edad > 18)
+                {
+                    Console.WriteLine("----ERROR----");
+                    Console.WriteLine(jugador + "no entra en el rango de edades admitidas (14 a 18)");
+                    Console.WriteLine("----ERROR----");
+
+
+
+
+                }
+                else
+                {
+                    i++;
+                }
+            }
+
+
+
+
+            Console.WriteLine("los jugadores fueron ingresados correctamente");
+
+
+
+
+            Console.ReadKey();
+        }
+    }
+}
+//----------------------------------------------------------------------------

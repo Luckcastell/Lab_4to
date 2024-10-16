@@ -1,0 +1,82 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int ae = 7, be = 8;
+            int dive = ae / be;
+            float af = 7, bf = 8;
+            float divf = af / bf;
+
+            Console.WriteLine(dive);
+            Console.WriteLine(divf);
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int ae = 13, be = 6;
+            int dive = ae / be;
+            float af = 13, bf = 6;
+            float divf = af / bf;
+            double ad = 13, bd = 6;
+            double divd = ad / bd;
+
+            Console.WriteLine(dive);
+            Console.WriteLine(divf);
+            Console.WriteLine(divd);
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            double numero1 = 123.45678;
+            double numero2 = 0.7777777;
+            double numero3 = 1542.655;
+            double numero4 = 10.1;
+            double numero5 = 25;
+
+            Console.WriteLine(numero1.ToString("n2"));
+            Console.WriteLine(numero2.ToString("n2"));
+            Console.WriteLine(numero3.ToString("n2"));
+            Console.WriteLine(numero4.ToString("n2"));
+            Console.WriteLine(numero5.ToString("n2"));
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------

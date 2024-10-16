@@ -1,0 +1,68 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int lista, voto1 = 6, voto2 = 12, voto3 = 12;
+            Console.WriteLine("eliga por que lista vota:");
+            Console.WriteLine("1 para la lista de:        |2 para la lista de:   |3 para la lista de:");
+            Console.WriteLine("*Bibiana Vizcaíno-Puga     |*Marcial del Millán   |*Rosa María ");
+            Console.WriteLine("*Bautista Garcés           |*Priscila Rey         |*Roberto Solé ");
+            Console.WriteLine("*Violeta Guzmán Baeza      |*Nazaret Badía Ribas  |*Tomasa Morelli");
+            Console.WriteLine("*Jose Manuel Galván Arranz |*Carla Blázquez       |*Herminia Valle");
+            Console.WriteLine("");
+            Console.WriteLine("lista 1: " + voto1 + " votos|" + "lista 2: " + voto2 + " votos|" + "lista 3: " + voto3 + " votos");
+            lista = int.Parse(Console.ReadLine());
+            switch (lista)
+            {
+                case 1:
+                    voto1 += 1;
+                    break;
+                case 2:
+                    voto2 += 1;
+                    break;
+                case 3:
+                    voto3 += 1;
+                    break;
+                default:
+                    Console.WriteLine("voto invalido");
+                    break;
+            }
+
+            Console.WriteLine("votaste por la lista: " + lista);
+            Console.WriteLine("lista 1: " + voto1 + " votos|" + "lista 2: " + voto2 + " votos|" + "lista 3: " + voto3 + " votos | votaron " + (voto1 + voto2 + voto3) + " personas");
+            if (voto1 > voto2 && voto1 > voto3)
+            {
+                Console.WriteLine("gano la lista 1");
+            }
+            else if (voto2 > voto1 && voto2 > voto3)
+            {
+                Console.WriteLine("gano la lista 2");
+            }
+            else if (voto3 > voto2 && voto3 > voto1)
+            {
+                Console.WriteLine("gano la lista 3");
+            }
+            else if (voto1 == voto2 && voto1 > voto3)
+            {
+                Console.WriteLine("empataron las listas 1 y 2");
+            }
+            else if (voto1 == voto3 && voto1 > voto2)
+            {
+                Console.WriteLine("empataron las listas 1 y 3");
+            }
+            else if (voto2 == voto3 && voto2 > voto1)
+            {
+                Console.WriteLine("empataron las listas 2 y 3");
+            }
+            Console.ReadKey();
+        }
+    }
+}

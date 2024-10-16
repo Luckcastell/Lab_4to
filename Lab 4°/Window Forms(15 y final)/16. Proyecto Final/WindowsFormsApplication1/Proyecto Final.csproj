@@ -1,0 +1,119 @@
+﻿<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{0842183F-1ACF-45CD-8C5B-4E0C4D98C25C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <NoStandardLibraries>false</NoStandardLibraries>
+    <AssemblyName>WindowsApplication</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace>Proyecto_Final</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Agradecedimiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Agradecedimiento.Designer.cs">
+      <DependentUpon>Agradecedimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nivel_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nivel_1.Designer.cs">
+      <DependentUpon>Nivel_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nivel_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nivel_2.Designer.cs">
+      <DependentUpon>Nivel_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nivel_3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nivel_3.Designer.cs">
+      <DependentUpon>Nivel_3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Preguntas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Preguntas.Designer.cs">
+      <DependentUpon>Preguntas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Agradecedimiento.resx">
+      <DependentUpon>Agradecedimiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nivel_1.resx">
+      <DependentUpon>Nivel_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nivel_2.resx">
+      <DependentUpon>Nivel_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nivel_3.resx">
+      <DependentUpon>Nivel_3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Preguntas.resx">
+      <DependentUpon>Preguntas.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".vs\slnx.sqlite" />
+    <None Include=".vs\WindowsFormsApplication1\FileContentIndex\c4c56e48-50fd-4d72-9dba-778f94a0bfef.vsidx" />
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include=".vs\WindowsFormsApplication1\v17\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Preguntas.txt" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSHARP.Targets" />
+  <ProjectExtensions>
+    <VisualStudio AllowExistingFolder="true" />
+  </ProjectExtensions>
+</Project>

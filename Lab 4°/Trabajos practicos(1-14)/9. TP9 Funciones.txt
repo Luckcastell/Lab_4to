@@ -1,0 +1,375 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string nombre = "jose";
+            
+            Saludar(nombre);
+
+            Console.ReadKey();
+        }
+        static void Saludar(string nombre)
+        {
+            Console.WriteLine(nombre);
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string nombre = "jose";
+            
+            Saludar(nombre);
+
+            Console.ReadKey();
+        }
+        static void Saludar(string nombre)
+        {
+            Console.WriteLine("hola " + nombre);
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string nombre = "jose";
+
+            Cambiar(nombre);
+
+            Console.WriteLine(nombre);
+
+            Console.ReadKey();
+        }
+        static string Cambiar(string nombre)
+        {
+            return "hola " + nombre;
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese un valor: ");
+            a = int.Parse(Console.ReadLine());
+
+            int b;
+            Console.WriteLine("ingrese un valor: ");
+            b = int.Parse(Console.ReadLine());
+
+
+            Console.WriteLine(Sumar(a, b));
+
+            Console.ReadKey();
+        }
+        static int Sumar(int a, int b)
+        {
+            return a + b;
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            float a;
+            Console.WriteLine("ingrese un valor: ");
+            a = float.Parse(Console.ReadLine());
+
+            float b;
+            Console.WriteLine("ingrese un valor: ");
+            b = float.Parse(Console.ReadLine());
+
+
+            Console.WriteLine(Sumar(a, b));
+
+            Console.ReadKey();
+        }
+        static float Sumar(float a, float b)
+        {
+            return a + b;
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            float a;
+            Console.WriteLine("ingrese un valor: ");
+            a = float.Parse(Console.ReadLine());
+
+            float b;
+            Console.WriteLine("ingrese un valor: ");
+            b = float.Parse(Console.ReadLine());
+
+            float c;
+            Console.WriteLine("ingrese un valor: ");
+            c = float.Parse(Console.ReadLine());
+
+
+            Console.WriteLine(Sumar(a, b, c));
+
+            Console.ReadKey();
+        }
+        static float Sumar(float a, float b, float c)
+        {
+            return a + b + c;
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese un valor: ");
+            a = int.Parse(Console.ReadLine());
+
+            Console.WriteLine(Cuadrado(a));
+
+            Console.ReadKey();
+        }
+        static float Cuadrado(int a)
+        {
+            return a * a;
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string palabra;
+            Console.WriteLine("ingrese una palabra");
+            palabra = Console.ReadLine();
+
+            Console.WriteLine(VerInicial(palabra));
+
+            Console.ReadKey();
+        }
+        static char VerInicial(string palabra)
+        {
+            return palabra[0];
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string palabra;
+            Console.WriteLine("ingrese una palabra");
+            palabra = Console.ReadLine();
+
+            Console.WriteLine(VerInicial(palabra));
+
+            Console.ReadKey();
+        }
+        static char VerInicial(string palabra)
+        {
+            return palabra[palabra.Length - 1];
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("ingrese su edad");
+            int edad;
+            edad = int.Parse(Console.ReadLine());
+
+            Console.WriteLine(EsMayorDeEdad(edad));
+
+            Console.ReadKey();
+        }
+        static bool EsMayorDeEdad(int edad)
+        {
+            return edad >= 18;
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("ingrese un numero");
+            int a;
+            a = int.Parse(Console.ReadLine());
+            Console.WriteLine("ingrese otro numero");
+            int b;
+            b = int.Parse(Console.ReadLine());
+
+            Console.WriteLine(CalcularMenor(a, b));
+
+            Console.ReadKey();
+        }
+        static int CalcularMenor(int a, int b)
+        {
+            if (a < b)
+            {
+                return a;
+            }
+            else if (a > b)
+            {
+                return b;
+            }
+            else
+            {
+                return 999999999;
+            }
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("ingrese una palabra");
+            string palabra;
+            palabra = Console.ReadLine();
+            Console.WriteLine("ingrese una letra");
+            char letra;
+            letra = char.Parse(Console.ReadLine());
+
+            Console.WriteLine(ContarLetra(palabra, letra));
+
+            Console.ReadKey();
+        }
+        static int ContarLetra (string palabra, char letra)
+        {
+            int contado = 0;
+            for (int i = 0; i < palabra.Length; i++)
+            {
+                if (palabra[i] == letra)
+                {
+                    contado++;
+                }
+            }
+            return contado;
+        }
+    }
+}
+
+//-----------------------------------------------------------------------------------------

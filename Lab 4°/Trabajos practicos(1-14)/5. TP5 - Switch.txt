@@ -1,0 +1,550 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string a;
+            Console.WriteLine("ingrese la nota(EP/S/A)");
+            a = Console.ReadLine(); 
+            switch (a)
+            {
+                case "EP":
+                    Console.WriteLine("En Proceso");
+                    break;
+                case "S":
+                    Console.WriteLine("Suficiente");
+                    break;
+                case "A":
+                    Console.WriteLine("Avanzado");
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string a;
+            Console.WriteLine("ingrese la letra");
+            a = Console.ReadLine(); 
+            switch (a)
+            {
+                case "a":
+                case "A":
+                case "e":
+                case "E":
+                case "i":
+                case "I":
+                case "o":
+                case "O":
+                case "u":
+                case "U":
+                    Console.WriteLine("es vocal");
+                    break;
+                default:
+                    Console.WriteLine("no es vocal");
+                    break;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("ingrese un numero de mes: ");
+            int mes = int.Parse(Console.ReadLine());
+
+
+
+            string nombre;
+            switch (mes)
+            {
+                case 1:
+                    nombre = "Enero";
+                    break;
+                case 2:
+                    nombre = "Febrero";
+                    break;
+                case 3:
+                    nombre = "Marzo";
+                    break;
+                case 4:
+                    nombre = "Abril";
+                    break;
+                case 5:
+                    nombre = "Mayo";
+                    break;
+                case 6:
+                    nombre = "Junio";
+                    break;
+                case 7:
+                    nombre = "Julio";
+                    break;
+                case 8:
+                    nombre = "Agosto";
+                    break;
+                case 9:
+                    nombre = "Septiembre";
+                    break;
+                case 10:
+                    nombre = "Octubre";
+                    break;
+                case 11:
+                    nombre = "Noviembre";
+                    break;
+                case 12:
+                    nombre = "Diciembre";
+                    break;
+                default:
+                    nombre = "ERROR";
+                    break;
+            }
+
+            Console.WriteLine(nombre);
+
+
+            string bimestre;
+            switch (mes)
+            {
+                case 1:
+                case 2:
+                    bimestre = "1° Bimestre";
+                    break;
+                case 3:
+                case 4:
+                    bimestre = "2° Bimestre";
+                    break;
+                case 5:
+                case 6:
+                    bimestre = "3° Bimestre";
+                    break;
+                case 7:
+                case 8:
+                    bimestre = "4° Bimestre";
+                    break;
+                case 9:
+                case 10:
+                    bimestre = "5° Bimestre";
+                    break;
+                case 11:
+                case 12:
+                    bimestre = "6° Bimestre";
+                    break;
+                default:
+                    bimestre = "ERROR";
+                    break;
+            }
+
+            Console.WriteLine(bimestre);
+
+
+            string trimestre;
+            switch (mes)
+            {
+                case 1:
+                case 2:
+                case 3:
+                    trimestre = "1° Trimestre";
+                    break;
+                case 4:
+                case 5:
+                case 6:
+                    trimestre = "2° Trimestre";
+                    break;
+                case 7:
+                case 8:
+                case 9:
+                    trimestre = "3° Trimestre";
+                    break;
+                case 10:
+                case 11:
+                case 12:
+                    trimestre = "4° Trimestre";
+                    break;
+                default:
+                    trimestre = "ERROR";
+                    break;
+            }
+
+            Console.WriteLine(trimestre);
+
+
+            string cuatrimestre;
+            switch (mes)
+            {
+                case 1:
+                case 2:
+                case 3:
+                case 4:
+                    cuatrimestre = "1° Cuatrimestre";
+                    break;
+                case 5:
+                case 6:
+                case 7:
+                case 8:
+                    cuatrimestre = "2° Cuatrimestre";
+                    break;
+                case 9:
+                case 10:
+                case 11:
+                case 12:
+                    cuatrimestre = "3° Cuatrimestre";
+                    break;
+                default:
+                    cuatrimestre = "ERROR";
+                    break;
+            }
+
+            Console.WriteLine(cuatrimestre);
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese un valor entre 1 y 10");
+            a = int.Parse(Console.ReadLine()); 
+            switch (a)
+            {
+                case 1:
+                case 3:
+                case 5:
+                case 7:
+                case 9:
+                    Console.WriteLine("es par");
+                    break;
+                case 2:
+                case 4:
+                case 6:
+                case 8:
+                case 10:
+                    Console.WriteLine("es impar");
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese un valor entre 1 y 10");
+            a = int.Parse(Console.ReadLine()); 
+            switch (a)
+            {
+                case 1:
+                case 2:
+                case 3:
+                case 5:
+                case 7:
+                    Console.WriteLine("es primo");
+                    break;
+                case 4:
+                case 6:
+                case 8:
+                case 9:
+                case 10:
+                    Console.WriteLine("no es primo");
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string a;
+            Console.WriteLine("ingrese su signo del zodiaco");
+            a = Console.ReadLine(); 
+            switch (a)
+            {
+                case "Cáncer":
+                case "Escorpio":
+                case "Piscis":
+                    Console.WriteLine("es Agua");
+                    break;
+                case "Géminis":
+                case "Libra":
+                case "Acuario":
+                    Console.WriteLine("es Aire");
+                    break;
+                case "Aries":
+                case "Leo":
+                case "Sagitario":
+                    Console.WriteLine("es Fuego");
+                    break;
+                case "Tauro":
+                case "Virgo":
+                case "Capricornio":
+                    Console.WriteLine("es Tierra");
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int a;
+            Console.WriteLine("ingrese valor a");
+            a = int.Parse(Console.ReadLine());
+
+            int b;
+            Console.WriteLine("ingrese valor b");
+            b = int.Parse(Console.ReadLine());
+
+            char signo;
+            Console.WriteLine("ingrese un el tipo de operacion(+|-|*|/)");
+            signo = char.Parse(Console.ReadLine());
+            switch (signo)
+            {
+                case '+':
+                    Console.WriteLine(a + b);
+                    break;
+                case '-':
+                    Console.WriteLine(a - b);
+                    break;
+                case '*':
+                    Console.WriteLine(a * b);
+                    break;
+                case '/':
+                    if (b != 0)
+                    {
+                        Console.WriteLine(a / b);
+                    }
+                    else
+                    {
+                        Console.WriteLine("ERROR");
+                    }
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int sueldo;
+            Console.WriteLine("ingrese sueldo");
+            sueldo = int.Parse(Console.ReadLine());
+
+            int años;
+            Console.WriteLine("ingrese años de antiguedad");
+            Console.WriteLine("1) de 0 a 1 año");
+            Console.WriteLine("2) de 1 a 3 años");
+            Console.WriteLine("3) de 3 a 4 años");
+            Console.WriteLine("4) 5 años o mas");
+           años = int.Parse(Console.ReadLine());
+
+            switch (años)
+            {
+                case 1:
+                    Console.WriteLine(sueldo + (sueldo / 100 * 5));
+                    break;
+                case 2:
+                    Console.WriteLine(sueldo + (sueldo / 100 * 10));
+                    break;
+                case 3:
+                    Console.WriteLine(sueldo + (sueldo / 100 * 15));
+                    break;
+                case 4:
+                    Console.WriteLine(sueldo + (sueldo / 100 * 20));
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int precio = 0;
+            int hamburguesa;
+            Console.WriteLine("ingrese que combo de hamburgesa quiere: ");
+            Console.WriteLine("1) Con queso $1500");
+            Console.WriteLine("2) Con lechuga y tomate $1900");
+            Console.WriteLine("3) Vegana $2000");
+            hamburguesa = int.Parse(Console.ReadLine());
+
+            switch (hamburguesa)
+            {
+                case 1:
+                    precio += 1500;
+                    break;
+                case 2:
+                    precio += 1900;
+                    break;
+                case 3:
+                    precio += 2000;
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+
+            int papas;
+            Console.WriteLine("ingrese que papas quiere: ");
+            Console.WriteLine("1) Chicas $550");
+            Console.WriteLine("2) Medianas $780");
+            Console.WriteLine("3) Grandes $1012");
+            papas = int.Parse(Console.ReadLine());
+
+            switch (papas)
+            {
+                case 1:
+                    precio += 550;
+                    break;
+                case 2:
+                    precio += 780;
+                    break;
+                case 3:
+                    precio += 1012;
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+
+            int bebida;
+            Console.WriteLine("ingrese que bebida quiere: ");
+            Console.WriteLine("1) Agua $700");
+            Console.WriteLine("2) Gaseosa $960");
+            Console.WriteLine("3) Es todo re caro, tomo agua de lluvia $0");
+            bebida = int.Parse(Console.ReadLine());
+
+            switch (bebida)
+            {
+                case 1:
+                    precio += 700;
+                    break;
+                case 2:
+                    precio += 960;
+                    break;
+                case 3:
+                    precio += 0;
+                    break;
+                default:
+                    Console.WriteLine("ERROR");
+                    break;
+            }
+
+            Console.WriteLine("total:" + precio);
+            Console.ReadKey();
+        }
+    }
+}
+//-----------------------------------------------------------------------------------------
